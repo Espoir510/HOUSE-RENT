@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#e8ece4"/>
+  <path d="M0 620 290 400l205 155 245-255 460 365v135H0Z" fill="#d4dfd4"/>
+  <path d="M260 540V350l340-210 340 210v330H260Z" fill="#f7f6f0"/>
+  <path d="M220 360 600 125l380 235-35 55-345-213-345 213Z" fill="#53715d"/>
+  <path d="M390 410h145v280H390zm275 0h145v130H665zm0 190h145v90H665Z" fill="#c6d6c7"/>
+  <text x="600" y="755" fill="#607465" font-family="Arial,sans-serif" font-size="24" text-anchor="middle">Property photo</text>
+</svg>
